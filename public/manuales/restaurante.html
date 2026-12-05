@@ -59,7 +59,7 @@
       <tr><td><b>Cocina</b> / <b>Barra</b></td><td>Pantalla de preparación (KDS) con columnas Nuevas / En preparación / Listas.</td></tr>
       <tr><td><b>Insumos</b></td><td>Materia prima (kg, g, l, ml, piezas): stock, mínimo, costo y área.</td></tr>
       <tr><td><b>Recetas</b></td><td>Relaciona cada producto con sus insumos para descontarlos solos.</td></tr>
-      <tr><td><b>Códigos QR</b></td><td>Imprime el QR de cada mesa y define horarios del menú por categoría.</td></tr>
+      <tr><td><b>Menú QR</b></td><td>Imprime el QR de cada mesa, activa el pedido por QR y define horarios del menú por categoría. Es la misma pantalla del QR del negocio.</td></tr>
       <tr><td><b>Reseñas</b> (en Operatividad)</td><td>Opiniones de tus clientes, las que fueron a Google y las negativas por atender.</td></tr>
     </table>
 
@@ -115,9 +115,9 @@
     <h2 id="s12"><span class="num">8.</span>Menú QR en la mesa</h2>
     <p>El cliente escanea el QR de su mesa, ve tu menú con fotos y manda el pedido directo a cocina. Disponible en <b>POS + Restaurante</b> y <b>Suite Restaurante</b> (no en Restaurante Lite).</p>
     <div class="steps">
-      <div class="s"><h4>Actívalo</h4><p>En <span class="path">Restaurante → Códigos QR</span> prende <b>“Pedido por QR en la mesa”</b>. Si quieres revisar cada pedido antes de cocina, prende <b>“El mesero confirma antes de ir a cocina”</b>.</p></div>
+      <div class="s"><h4>Actívalo</h4><p>En <span class="path">Menú QR</span> prende <b>“Pedido por QR en la mesa”</b>. Si quieres revisar cada pedido antes de cocina, prende <b>“El mesero confirma antes de ir a cocina”</b>.</p></div>
       <div class="s"><h4>Elige cómo se cobra</h4><p><b>Cobro:</b> “Se carga a la cuenta de la mesa (paga con el mesero)”, “Paga en línea al ordenar (requiere Stripe)” o “El cliente elige”.</p></div>
-      <div class="s"><h4>Imprime los códigos</h4><p>En <span class="path">Restaurante → Códigos QR</span> toca <b>“Imprimir todos”</b> y pon cada uno en su mesa.</p></div>
+      <div class="s"><h4>Imprime los códigos</h4><p>En <span class="path">Menú QR</span> toca <b>“Imprimir todos”</b> y pon cada uno en su mesa.</p></div>
     </div>
     <h3>Lo que ve el cliente</h3>
     <ul>
@@ -132,7 +132,7 @@
     <h3>Aura en el menú QR</h3>
     <p>Un asistente con IA dentro del menú: el cliente toca <b>“Pregúntale a Aura”</b> y le pregunta qué pedir o cualquier duda del menú. Aura recomienda platillos de tu carta y cada recomendación sale como tarjeta con <b>“Agregar”</b>; el cliente envía su pedido como siempre. Responde en el idioma del cliente.</p>
     <div class="steps">
-      <div class="s"><h4>Actívala</h4><p>En <span class="path">Restaurante → Códigos QR</span>, dentro de “Pedido por QR en la mesa”, prende <b>“Aura en el menú QR”</b>. Viene apagada.</p></div>
+      <div class="s"><h4>Actívala</h4><p>En <span class="path">Menú QR</span>, dentro de “Pedido por QR en la mesa”, prende <b>“Aura en el menú QR”</b>. Viene apagada.</p></div>
       <div class="s"><h4>Dale tus notas (opcional)</h4><p>En <b>“Notas para Aura”</b> escribe lo que no está en el menú: platillo de temporada, promociones, alérgenos, estacionamiento. Si no escribes nada, usa la información de tu agente de WhatsApp si lo tienes.</p></div>
     </div>
     <ul>
@@ -148,7 +148,7 @@
       <li><b>“Mi cuenta”</b>: ve todo lo que lleva la mesa (incluido lo que capturó el mesero), lo ya pagado y lo que falta. Puede tocar <b>“Prefiero pagar con el mesero”</b> (avisa que la mesa pide la cuenta) o pagar con tarjeta.</li>
     </ul>
     <h3>Pago con tarjeta desde la mesa</h3>
-    <p>Prende <b>“El cliente puede pagar su cuenta desde el QR”</b> en <span class="path">Restaurante → Códigos QR</span> (requiere tus pagos en línea con Stripe activos en Tienda Online). El cliente paga <b>Todo</b> o <b>Solo mi parte</b>, puede dividir entre 2 a 6 personas o escribir un monto, y agregar propina (10%, 15% o 20%). Te llega el aviso “Mesa 4 pagó $X en línea” y el pago se descuenta de la cuenta de la mesa.</p>
+    <p>Prende <b>“El cliente puede pagar su cuenta desde el QR”</b> en <span class="path">Menú QR</span> (requiere tus pagos en línea con Stripe activos en Tienda Online). El cliente paga <b>Todo</b> o <b>Solo mi parte</b>, puede dividir entre 2 a 6 personas o escribir un monto, y agregar propina (10%, 15% o 20%). Te llega el aviso “Mesa 4 pagó $X en línea” y el pago se descuenta de la cuenta de la mesa.</p>
     <h3>Aviso en el plano de Mesas</h3>
     <p>Cuando una mesa llama al mesero o pide la cuenta, cualquier mesero lo ve en <b>Mesas</b>:</p>
     <ul>
@@ -177,7 +177,7 @@
       <tr><td><b>Solo se vende en un horario</b></td><td>Para desayunos, comida corrida, etc. Fuera de horario se oculta o se ve “Disponible desde las 7:00”.</td></tr>
     </table>
     <h3>Horarios por categoría</h3>
-    <p>En <span class="path">Restaurante → Códigos QR</span>, tarjeta <b>“Horarios del menú por categoría”</b>: elige horas y días para una categoría completa (ej. Desayunos de 7:00 a 12:00). Sin días marcados aplica todos los días. Marca “Ocultar fuera de horario” si no quieres que se vea.</p>
+    <p>En <span class="path">Menú QR</span>, tarjeta <b>“Horarios del menú por categoría”</b>: elige horas y días para una categoría completa (ej. Desayunos de 7:00 a 12:00). Sin días marcados aplica todos los días. Marca “Ocultar fuera de horario” si no quieres que se vea.</p>
 
     <h2 id="s15"><span class="num">11.</span>Pedidos en línea y avisos por WhatsApp</h2>
     <ul>
@@ -244,7 +244,7 @@
       <tr><td>No aparece la sección Restaurante.</td><td>El add-on no está activo (o el plan es Lite). El dueño lo activa.</td></tr>
       <tr><td>Las reservas no están disponibles.</td><td>Requieren add-on activo, el toggle encendido y al menos una mesa creada.</td></tr>
       <tr><td>Cancelar/liberar cuenta pide autorización.</td><td>Necesita encargado o dueño; el mesero solo no puede.</td></tr>
-      <tr><td>El QR dice que el pedido por QR no está activo.</td><td>Prende “Pedido por QR en la mesa” en Restaurante → Códigos QR (arriba de los códigos de las mesas). En Restaurante Lite el menú QR no está incluido.</td></tr>
+      <tr><td>El QR dice que el pedido por QR no está activo.</td><td>Prende “Pedido por QR en la mesa” en Menú QR (arriba de los códigos de las mesas). En Restaurante Lite el menú QR no está incluido.</td></tr>
       <tr><td>No sale el pago con tarjeta en “Mi cuenta”.</td><td>Prende “El cliente puede pagar su cuenta desde el QR” y activa tus pagos en línea con Stripe.</td></tr>
       <tr><td>Una mesa sigue en rojo.</td><td>Alguien debe tocar “Atender”. Los llamados de más de 3 horas se ocultan solos.</td></tr>
       <tr><td>No llegan los WhatsApp de “pedido listo”.</td><td>Conecta tu WhatsApp en Marketing y revisa que el cliente haya dejado su teléfono.</td></tr>
