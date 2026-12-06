@@ -28,6 +28,7 @@
         <li><a href="#t5">Clip: conectar</a></li>
         <li><a href="#t6">Clip: cobrar y cancelar</a></li>
         <li><a href="#t7">Pago combinado</a></li>
+        <li><a href="#t9">Cobrar la cuenta de una mesa</a></li>
         <li><a href="#t8">Solución de problemas</a></li>
       </ol>
     </div>
@@ -120,9 +121,18 @@
 
     <h2 id="t7"><span class="num">7.</span>Pago combinado</h2>
     <p>Si el cliente paga una parte en efectivo y otra con tarjeta, en la ventana de cobro toca <b>“Combinar pagos”</b>, escribe cuánto va en cada forma y confirma. Con <b>“Cobrar la parte con tarjeta en la terminal”</b> encendido, solo esa parte se manda a la terminal y la venta se registra completa cuando se paga.</p>
+    <p>Esto es en la pantalla de Venta. En <b>Mesas</b> del restaurante, la parte con tarjeta de un pago combinado todavía no se manda a la terminal: cóbrala en la terminal a mano y regístrala en ALGORA.</p>
     <div class="box warn"><div class="t">No cierres la ventana de cobro</div><p>Mientras dice “Esperando el pago en la terminal”, no la cierres: si el cliente paga, la venta se tiene que registrar. Si necesitas salir, primero cancela el cobro. Enviar cobros a la terminal necesita internet.</p></div>
 
-    <h2 id="t8"><span class="num">8.</span>Solución de problemas</h2>
+    <h2 id="t9"><span class="num">8.</span>Cobrar la cuenta de una mesa</h2>
+    <p>En <b>Mesas</b>, al cobrar con <b>Tarjeta</b> (todo, partes iguales, por productos, por monto o por comensal) aparece <b>“Enviar cobro a la terminal”</b>: el monto de esa parte llega a la terminal y se registra al aprobarse.</p>
+    <ul>
+      <li><b>“Ya lo cobré en otra terminal”</b>: si el cliente pagó en una terminal que no está conectada, registra el pago con tarjeta sin mandar nada.</li>
+      <li><b>Clip cobró solo una parte:</b> puedes <b>“Cobrar el resto en efectivo”</b>.</li>
+      <li><b>Si se cerró la pantalla a medio cobro:</b> al volver a la mesa sale el aviso <b>“Cobro con terminal sin registrar”</b> con el estado que reporta la terminal. Si dice PAGADO, regístralo con Tarjeta y “Ya lo cobré en otra terminal” para no cobrarlo dos veces.</li>
+    </ul>
+
+    <h2 id="t8"><span class="num">9.</span>Solución de problemas</h2>
     <table>
       <tr><th>Situación</th><th>Qué hacer</th></tr>
       <tr><td>“El Access Token no parece válido”.</td><td>Copia el de “Credenciales de producción” (empieza con APP_USR-), no el de pruebas.</td></tr>

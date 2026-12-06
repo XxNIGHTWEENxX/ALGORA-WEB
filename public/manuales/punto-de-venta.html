@@ -71,6 +71,15 @@
       <div class="s"><h4>Pulsa “Cobrar $…”</h4><p>Si la caja está cerrada, toca <b>“Abrir caja para cobrar”</b>: escribes el cambio inicial y la caja se abre ahí mismo, sin salir de la venta.</p></div>
       <div class="s"><h4>Elige la forma de pago</h4><p><b>Efectivo:</b> teclea lo recibido o usa los botones <b>“Exacto”</b>, $20, $50, $100, $200, $500, $1000; ves el cambio. <b>Tarjeta:</b> cobra en tu terminal; con <b>Mercado Pago Point</b> toca <b>“Crédito”</b> o <b>“Débito”</b>, y con <b>Clip</b> toca <b>“Enviar cobro a la terminal”</b>. La venta se confirma sola al aprobarse el pago (ver <a href="terminales-de-cobro.html">manual de Terminales de cobro</a>). <b>Transferencia:</b> el cliente te transfiere y tú confirmas que llegó.</p></div>
       <div class="s"><h4>Confirma</h4><p>El botón dice <b>“Confirmar · Cambio $X”</b> (efectivo) o <b>“Confirmar pago”</b>. Se guarda la venta, baja el stock y aparece <b>“Venta completada”</b> con los botones <b>WhatsApp</b>, <b>Imprimir</b>, <b>Facturar</b> y <b>Nueva venta</b>.</p></div>
+      <div class="s"><h4>Sigue con la siguiente</h4><p>No necesitas cerrar el ticket: <b>Enter</b> o <b>Esc</b> equivalen a <b>“Nueva venta”</b>, y si escaneas un producto o presionas <b>F2</b> con el ticket abierto, empieza la siguiente venta con ese producto.</p></div>
+    </div>
+    <div class="box tip">
+      <div class="t">Más rápido en caja</div>
+      <ul>
+        <li><b>Forma de pago recordada:</b> la ventana de cobro abre con el último método que usaste en ese equipo. Dentro de ella, <b>F6</b> = efectivo, <b>F7</b> = tarjeta y <b>F8</b> = transferencia.</li>
+        <li><b>Impresión automática:</b> en la ventana de “Venta completada” marca <b>“Imprimir el ticket automáticamente en este equipo”</b> y cada venta se imprime sola. Se guarda por equipo: la caja puede imprimir y la tablet no.</li>
+        <li><b>Apartar venta (F8 en la pantalla de venta):</b> guarda el carrito para atender a otro cliente. Lo recuperas en <b>“Apartadas”</b>. Si recargas la página o se va la luz, el carrito sigue ahí.</li>
+      </ul>
     </div>
 
     <h3>Pago combinado (dos o tres formas de pago)</h3>
@@ -100,11 +109,13 @@
     <p>En <span class="path">Catálogos → Productos</span> tienes <b>“Importar”</b> (Excel o CSV), <b>“Etiquetas”</b> (imprimir códigos), <b>“Escanear”</b> y <b>“+ Nuevo producto”</b>.</p>
     <div class="steps">
       <div class="s"><h4>Nuevo producto</h4><p><b>“+ Nuevo producto”</b> (o <b>“Escanear”</b> un código para prellenar nombre y foto).</p></div>
-      <div class="s"><h4>Llena los datos</h4><p><b>Nombre</b> y <b>Precio</b> son obligatorios. Opcional: Costo, SKU, Código de barras (<b>“Generar EAN-13”</b>), <b>“Descripción (opcional)”</b> (se ve en la tienda en línea), <b>Clave SAT</b> (con <b>“Buscar clave”</b>), <b>IVA</b> (Gravado (16%) / Tasa 0% / Exento), <b>IEPS (%)</b>, Categoría y foto (Galería o cámara; casilla <b>“Quitar fondo y dejarlo blanco”</b>).</p></div>
+      <div class="s"><h4>Llena lo básico</h4><p>Arriba están <b>foto</b> (Galería o cámara; casilla <b>“Quitar fondo y dejarlo blanco”</b>), <b>Nombre</b> y <b>Precio</b>, que son lo único obligatorio, y luego Costo, Categoría y existencias. Con eso ya puedes guardar.</p></div>
+      <div class="s"><h4>“Más opciones” (si lo necesitas)</h4><p>Ábrelo para SKU, Código de barras (<b>“Generar EAN-13”</b>), <b>Descripción</b> (se ve en la tienda en línea), venta a granel, <b>Clave SAT</b> (con <b>“Buscar clave”</b>), <b>IVA</b> (Gravado (16%) / Tasa 0% / Exento), <b>IEPS (%)</b> y aderezos o extras.</p></div>
       <div class="s"><h4>Inventario y unidad</h4><p>Activa <b>“Controlar inventario”</b> y define el <b>Stock actual</b>. En <b>Unidad de venta</b>, kg, gramo, litro, mililitro, onza y metro activan la venta <b>a granel</b>; pieza, caja, paquete, par y rollo se venden por unidad.</p></div>
       <div class="s"><h4>Opciones (aderezos, extras)</h4><p>Opcional: <b>“+ Agregar grupo”</b> (ej. “Aderezos”) con <b>Min</b>, <b>Max</b>, <b>Gratis</b> y <b>Obligatorio</b>; agrega opciones con <b>“+ Agregar opción”</b> y su precio extra. Con el módulo Restaurante también puedes marcarlo como combo.</p></div>
-      <div class="s"><h4>Guarda</h4><p>Pulsa <b>“Guardar”</b>. En cada fila tienes imprimir etiqueta, <b>historial de stock</b>, editar y eliminar (desactiva el producto, no borra sus ventas).</p></div>
+      <div class="s"><h4>Guarda</h4><p>Pulsa <b>“Guardar”</b>, o <b>“Guardar y crear otro”</b> para dar de alta varios seguidos: el formulario se vuelve a abrir vacío. En cada fila tienes imprimir etiqueta, <b>historial de stock</b>, editar y eliminar (desactiva el producto, no borra sus ventas).</p></div>
     </div>
+    <p><b>Buscar y filtrar:</b> el buscador encuentra por nombre, SKU o código de barras. El botón <b>“Existencias bajas”</b> deja solo los productos que llegaron a su mínimo (5 si no le pusiste uno); es la misma lista que abre el aviso de <b>Hoy</b>. La búsqueda y los filtros se quedan como los dejaste mientras no cierres la ventana.</p>
     <p><b>Departamentos:</b> el botón <b>“Departamentos”</b> agrupa tus categorías (ej. Alimentos, Bebidas): crea el departamento y asigna cada categoría. Sirve para filtrar el catálogo y ordenar la tienda en línea.</p>
 
     <figure class="shot"><img loading="lazy" src="/capturas/pos-catalogo.webp" alt="Catálogo de productos"><figcaption><b>Catálogo.</b> Tus productos con precio, foto y existencias. Desde aquí creas, editas e importas.</figcaption></figure>
@@ -120,7 +131,7 @@
 
     <h2 id="s6"><span class="num">6.</span>Caja: abrir, gastos y corte</h2>
     <div class="steps">
-      <div class="s"><h4>Abrir caja</h4><p>En <span class="path">Operatividad → Caja</span> → <b>“Abrir caja”</b>: <b>“Nombre de la caja”</b>, <b>“Encargado de la caja (opcional)”</b> (o “Sin asignar”) y <b>“Fondo de caja inicial”</b>. Solo el dueño o el administrador abren cajas.</p></div>
+      <div class="s"><h4>Abrir caja</h4><p>En <span class="path">Operatividad → Caja</span> → <b>“Abrir caja”</b>: <b>“Nombre de la caja”</b>, <b>“Encargado de la caja (opcional)”</b> (o “Sin asignar”) y <b>“Fondo de caja inicial”</b> (ya viene con el fondo de la última apertura; cámbialo si hoy es otro). Solo el dueño o el administrador abren cajas.</p></div>
       <div class="s"><h4>Varias cajas</h4><p>El dueño puede abrir <b>“+ Otra caja”</b> (libre para otro equipo o para usarla aquí), <b>“Cambiar de caja”</b> y reasignar el encargado. Las etiquetas <b>ESTE EQUIPO</b> y <b>ASIGNADA A TI</b> indican cuál usas.</p></div>
       <div class="s"><h4>Registrar un gasto</h4><p>En <b>“Gastos del negocio” → “Agregar gasto”</b>: Descripción y Monto. Se resta del efectivo esperado. Las devoluciones en efectivo se registran solas como gasto.</p></div>
       <div class="s"><h4>Cerrar caja (corte)</h4><p><b>“Cerrar caja (corte)”</b>: fondo + ventas en efectivo − gastos = <b>“Efectivo esperado”</b>. Escribe el <b>“Conteo real en caja (efectivo)”</b>, revisa la <b>Diferencia</b> y <b>“Confirmar cierre”</b>. Los cortes pasados están en <b>“Historial de cortes”</b> con su detalle.</p></div>
@@ -130,7 +141,7 @@
     <figure class="shot"><img loading="lazy" src="/capturas/pos-caja.webp" alt="Caja y corte"><figcaption><b>Caja.</b> Fondo, ventas y gastos con el efectivo esperado; abajo, el historial de cortes.</figcaption></figure>
 
     <h2 id="s7"><span class="num">7.</span>Clientes, crédito y abonos</h2>
-    <p>En <span class="path">Catálogos → Clientes</span> → <b>“+ Nuevo”</b> registras nombre o razón social, RFC, teléfono, email, régimen fiscal, uso CFDI, C.P. fiscal, <b>Límite de crédito</b> y <b>Días de crédito</b>.</p>
+    <p>En <span class="path">Catálogos → Clientes</span> → <b>“+ Nuevo”</b> basta con el <b>nombre</b> y el <b>teléfono</b>. Lo demás está plegado y lo abres solo si lo necesitas: <b>“Datos para factura”</b> (RFC, razón social, régimen fiscal, uso CFDI, C.P. fiscal) y <b>“Crédito”</b> (<b>Límite de crédito</b> y <b>Días de crédito</b>).</p>
     <ul>
       <li>Cada cliente muestra sus <b>visitas</b>, <b>gasto</b>, <b>última visita</b> y su <b>calificación</b> en las encuestas, con la etiqueta <b>Frecuente</b> o <b>Por recuperar</b>.</li>
       <li>Filtros <b>Frecuentes</b> (3 o más visitas en los últimos 45 días) y <b>Por recuperar</b> (2 o más visitas y más de 45 días sin volver: mándales una promoción desde Marketing). Ordena por nombre, mayor gasto, más visitas o visita reciente.</li>
@@ -142,7 +153,7 @@
 
     <h2 id="s12"><span class="num">8.</span>Ticket, ticket digital y encuesta</h2>
     <ul>
-      <li><b>“Imprimir”</b>: ticket de 58 u 80 mm con tu logo y pie de ticket (por defecto “¡Gracias por su compra!”).</li>
+      <li><b>“Imprimir”</b>: ticket de 58 u 80 mm con tu logo (el <b>Logo del negocio</b>, salvo que pongas uno distinto solo para el ticket) y pie de ticket (por defecto “¡Gracias por su compra!”).</li>
       <li><b>“WhatsApp”</b>: genera el PDF del ticket y lo comparte; el texto incluye el enlace a su <b>ticket digital</b>.</li>
       <li>Con las reseñas activas, el ticket impreso trae el QR <b>“Califícanos en 10 segundos”</b>: el cliente ve su ticket en el celular, lo descarga en PDF y califica su compra. Si le fue bien lo invitamos a tu ficha de Google Maps. Ver el <a href="resenas.html">manual de Reseñas</a>.</li>
       <li>Para reimprimir, toca la venta en <span class="path">Historial → Ventas</span>.</li>
@@ -183,7 +194,7 @@
     <h2 id="s8"><span class="num">11.</span>Facturación CFDI 4.0</h2>
     <div class="steps">
       <div class="s"><h4>Abre “Facturar venta”</h4><p>Desde el botón <b>“Facturar”</b> del ticket, o en <span class="path">Historial → Ventas</span> con el ícono <b>“Facturar (CFDI)”</b> (los empleados necesitan autorización).</p></div>
-      <div class="s"><h4>Captura los datos fiscales</h4><p><b>“Buscar cliente por RFC o nombre...”</b> o <b>“Nuevo cliente”</b>: <b>RFC</b>, <b>Razón social</b>, <b>Régimen fiscal</b>, <b>Uso CFDI</b>, <b>Email</b> y <b>C.P. fiscal</b> (5 dígitos; obligatorio para timbrar). Revisa el <b>“Resumen de factura”</b>.</p></div>
+      <div class="s"><h4>Captura los datos fiscales</h4><p>Si la venta ya tenía cliente, aparece seleccionado. Si no, <b>“Buscar cliente por RFC o nombre...”</b> o <b>“Nuevo cliente”</b>: <b>RFC</b>, <b>Razón social</b>, <b>Régimen fiscal</b>, <b>Uso CFDI</b>, <b>Email</b> y <b>C.P. fiscal</b> (5 dígitos; obligatorio para timbrar). Revisa el <b>“Resumen de factura”</b>.</p></div>
       <div class="s"><h4>Timbra</h4><p><b>“Timbrar factura CFDI”</b> (o <b>“Timbrar factura PPD”</b> en ventas a crédito). Luego <b>Descargar PDF</b>, <b>Descargar XML</b> o <b>“Enviar por correo a …”</b>. Arriba ves los timbres que te quedan.</p></div>
     </div>
     <div class="box warn">
@@ -199,7 +210,8 @@
     <p>En <span class="path">Administración → Config</span>:</p>
     <ul>
       <li><b>Datos del negocio:</b> nombre, RFC, dirección, teléfono, <b>Código de negocio</b> (el que usan tus empleados para entrar; botón “Copiar”) y <b>“Bloqueo de caja por inactividad (minutos)”</b> (0 = nunca; aplica por equipo).</li>
-      <li><b>Ticket impreso:</b> logo, pie de ticket, <b>Ancho de papel</b> (58 u 80 mm, por equipo) y <b>“Imprimir ticket de prueba”</b> (ver <a href="#impresora">Impresora térmica</a>).</li>
+      <li><b>Logo del negocio</b> (en Datos del negocio): es uno solo para el ticket, la tienda en línea, la tarjeta del monedero y la factura. Si quieres otro solo en el ticket, en Ticket impreso usa <b>“Usar otro solo en el ticket”</b>, y <b>“Usar el del negocio”</b> para regresar.</li>
+      <li><b>Ticket impreso:</b> pie de ticket, <b>Ancho de papel</b> (58 u 80 mm, por equipo) y <b>“Imprimir ticket de prueba”</b> (ver <a href="#impresora">Impresora térmica</a>).</li>
       <li><b>Monedero / Lealtad:</b> porcentaje de acumulación, tope de canje y canje mínimo (ver <a href="monedero.html">manual de Monedero</a>).</li>
       <li><b>Cajón de efectivo</b> (por equipo): <b>“Conectar cajón”</b>, <b>“Probar apertura”</b>, <b>“Buscar agente”</b> y abrir automáticamente al cobrar en efectivo. Con impresoras de driver de Windows se usa el <b>Agente de cajón ALGORA</b>.</li>
       <li><b>Terminales de cobro:</b> Mercado Pago Point y Clip (ver <a href="terminales-de-cobro.html">manual de Terminales de cobro</a>).</li>

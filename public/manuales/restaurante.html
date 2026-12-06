@@ -59,7 +59,7 @@
       <tr><td><b>Cocina</b> / <b>Barra</b></td><td>Pantalla de preparación (KDS) con columnas Nuevas / En preparación / Listas.</td></tr>
       <tr><td><b>Insumos</b></td><td>Materia prima (kg, g, l, ml, piezas): stock, mínimo, costo y área.</td></tr>
       <tr><td><b>Recetas</b></td><td>Relaciona cada producto con sus insumos para descontarlos solos.</td></tr>
-      <tr><td><b>Tus QR</b></td><td>Imprime el QR de cada mesa o cámbialo si se filtró, protégelos con la ubicación del negocio y pon horarios al menú por categoría.</td></tr>
+      <tr><td><b>Tus QR</b></td><td>Imprime el QR de cada mesa o cámbialo si se filtró, imprime por área o por mesa y, en <b>“Ajustes de tus mesas”</b>, protégelos con la ubicación del negocio y pon horarios al menú por categoría.</td></tr>
       <tr><td><b>Menú QR</b></td><td>Activa el pedido por QR, el cobro y Aura, y ve lo que vende Aura y lo que preguntan tus clientes. Es la misma pantalla del QR del negocio.</td></tr>
       <tr><td><b>Reseñas</b> (en Operatividad)</td><td>Opiniones de tus clientes, las que fueron a Google y las negativas por atender.</td></tr>
     </table>
@@ -79,12 +79,13 @@
       <div class="s"><h4>Agrega platillos</h4><p>Búscalos o filtra por categoría y tócalos. Ajusta cantidad con <b>−/+</b> y agrega notas por platillo (Sin cebolla, Término medio, Para llevar, etc.).</p></div>
       <div class="s"><h4>Manda a preparación</h4><p>Pulsa <b>“Mandar N a preparación”</b>. Los platillos pasan a “Enviado/servido” con su número de comanda y llegan a Cocina o Barra.</p></div>
     </div>
+    <p>Si sales de la mesa con platillos que no mandaste, ALGORA te pregunta si quieres mandarlos antes de salir (o <b>“Salir sin mandar”</b>), para que ningún pedido se quede sin llegar a cocina.</p>
     <div class="box tip"><div class="t">Precuenta</div><p>El botón <b>“Cuenta”</b> imprime la precuenta (marcada “NO ES COMPROBANTE DE PAGO”) para llevarla a la mesa sin cobrar.</p></div>
 
     <figure class="shot"><img loading="lazy" src="/capturas/resto-mesas.webp" alt="Mapa de mesas del restaurante"><figcaption><b>Mesas.</b> Estado de cada mesa (libre, ocupada, por cobrar) y su cuenta. Toca una para abrirla o tomar la comanda.</figcaption></figure>
 
     <h2 id="s5"><span class="num">5.</span>Cocina y barra (KDS)</h2>
-    <p>En <b>Cocina</b> o <b>Barra</b>, cada comanda empieza con <b>“Empezar”</b> (pasa a preparación) y luego <b>“Lista para entregar”</b>. Suena una alerta al entrar una comanda nueva. El color usa el <b>tiempo de preparación</b> de cada platillo: se pone <b>ámbar</b> cuando ya pasó su tiempo y <b>rojo</b> cuando lleva 1.5 veces ese tiempo (si no capturaste el tiempo, se usan 8 y 15 minutos). El <b>mesero</b> la ve en el banner “Listos para entregar” de Mesas o en <b>Para entregar</b> y pulsa <b>“Entregado”</b>.</p>
+    <p>En <b>Cocina</b> o <b>Barra</b>, cada comanda empieza con <b>“Empezar”</b> (pasa a preparación) y luego <b>“Lista para entregar”</b>. Si algún platillo de la comanda tiene receta, aparece el botón <b>“Ver receta”</b>; si no, no estorba. Suena una alerta al entrar una comanda nueva. El color usa el <b>tiempo de preparación</b> de cada platillo: se pone <b>ámbar</b> cuando ya pasó su tiempo y <b>rojo</b> cuando lleva 1.5 veces ese tiempo (si no capturaste el tiempo, se usan 8 y 15 minutos). El <b>mesero</b> la ve en el banner “Listos para entregar” de Mesas o en <b>Para entregar</b> y pulsa <b>“Entregado”</b>.</p>
     <ul>
       <li><b>Agotado en un toque:</b> cada platillo de una comanda tiene el botón <b>“Agotado”</b>. Al confirmarlo (“Marcar agotado”) deja de poderse pedir hoy por el menú QR y la tienda en línea. Al día siguiente vuelve solo.</li>
       <li><b>Pedidos en línea:</b> los pedidos pagados de la tienda en línea llegan solos, cada platillo a su estación (Cocina o Barra) según su receta. La tarjeta dice <b>ENVÍO</b> o <b>RECOGER</b>, con número de pedido y cliente.</li>
@@ -100,6 +101,14 @@
       <div class="s"><h4>Elige el modo</h4><p><b>Todo</b> (total + propina), <b>Partes iguales</b> (elige número de personas; al pagar la última se cierra la cuenta), <b>Por productos</b> (selecciona qué unidades cobrar ahora; el resto queda pendiente), <b>Por monto</b> (abonos libres hasta saldar) o <b>Por comensal</b> (ver abajo).</p></div>
       <div class="s"><h4>Método de pago</h4><p>Efectivo (calcula el cambio y <b>“Cobrar y abrir cajón”</b>), Tarjeta o Transferencia. Si pagan con dos métodos, usa <b>“Combinar pagos”</b>: escribes cuánto va con cada uno y el último renglón toma lo que falta.</p></div>
     </div>
+    <h3>Tarjeta con terminal Clip o Mercado Pago</h3>
+    <p>Si tienes una terminal conectada (ver <a href="terminales-de-cobro.html">manual de Terminales de cobro</a>), al elegir <b>Tarjeta</b> toca <b>“Enviar cobro a la terminal”</b>: el monto llega solo a la terminal y la cuenta se cierra al aprobarse el pago. Funciona en todos los modos (todo, partes iguales, por productos, por monto y por comensal).</p>
+    <ul>
+      <li>Si el cliente pagó en una terminal que no está conectada, toca <b>“Ya lo cobré en otra terminal”</b> para registrarlo con tarjeta sin mandar nada.</li>
+      <li>Si Clip cobra solo una parte, puedes <b>“Cobrar el resto en efectivo”</b>.</li>
+      <li>Si se cerró la pantalla a medio cobro, al volver sale el aviso <b>“Cobro con terminal sin registrar”</b> con lo que dice la terminal. Si ya dice PAGADO, regístralo con Tarjeta y “Ya lo cobré en otra terminal” para no cobrarlo dos veces.</li>
+      <li>En <b>“Combinar pagos”</b> la parte con tarjeta todavía no se manda a la terminal: cóbrala en la terminal a mano y regístrala en ALGORA.</li>
+    </ul>
     <div class="box tip"><div class="t">Cobro dividido en curso</div><p>Si cierras el cobro a medias, el progreso se guarda en la nube y solo podrás cobrar lo pendiente (no se recobra lo ya pagado). Otra tableta ve el mismo avance.</p></div>
     <h3>Cobro por comensal y cuenta compartida</h3>
     <div class="steps">
@@ -118,7 +127,7 @@
     <div class="steps">
       <div class="s"><h4>Actívalo</h4><p>En <span class="path">Menú QR</span> prende <b>“Pedido por QR en la mesa”</b>. Si quieres revisar cada pedido antes de cocina, prende <b>“El mesero confirma antes de ir a cocina”</b>.</p></div>
       <div class="s"><h4>Elige cómo se cobra</h4><p><b>Cobro:</b> “Se carga a la cuenta de la mesa (paga con el mesero)”, “Paga en línea al ordenar (requiere Stripe)” o “El cliente elige”.</p></div>
-      <div class="s"><h4>Imprime los códigos</h4><p>En <span class="path">Restaurante → Tus QR</span> toca <b>“Imprimir todos”</b> y pon cada uno en su mesa.</p></div>
+      <div class="s"><h4>Imprime los códigos</h4><p>En <span class="path">Restaurante → Tus QR</span> los códigos están hasta arriba. Toca <b>“Imprimir todos”</b>, en <b>“Imprimir solo un área”</b> el área que quieras (ej. Terraza) o <b>“Imprimir”</b> en una sola mesa, y pon cada uno en su mesa. Si un QR se filtró, <b>“Cambiar QR”</b> en esa mesa invalida el anterior.</p></div>
     </div>
     <h3>Lo que ve el cliente</h3>
     <ul>
@@ -178,7 +187,7 @@
       <tr><td><b>Solo se vende en un horario</b></td><td>Para desayunos, comida corrida, etc. Fuera de horario se oculta o se ve “Disponible desde las 7:00”.</td></tr>
     </table>
     <h3>Horarios por categoría</h3>
-    <p>En <span class="path">Restaurante → Tus QR</span>, tarjeta <b>“Horarios del menú por categoría”</b>: elige horas y días para una categoría completa (ej. Desayunos de 7:00 a 12:00). Sin días marcados aplica todos los días. Marca “Ocultar fuera de horario” si no quieres que se vea.</p>
+    <p>En <span class="path">Restaurante → Tus QR → Ajustes de tus mesas</span>, tarjeta <b>“Horarios del menú por categoría”</b>: elige horas y días para una categoría completa (ej. Desayunos de 7:00 a 12:00). Sin días marcados aplica todos los días. Marca “Ocultar fuera de horario” si no quieres que se vea.</p>
 
     <h2 id="s15"><span class="num">11.</span>Pedidos en línea y avisos por WhatsApp</h2>
     <ul>
