@@ -40,32 +40,33 @@
     </div>
 
     <h2 id="s1"><span class="num">1.</span>Antes de empezar (menú, roles y acceso)</h2>
-    <p>El menú de la izquierda se organiza en grupos. Las pantallas de este manual están en:</p>
+    <p>El menú tiene pocas opciones y cada una trae pestañas arriba. Las pantallas de este manual están en (si no encuentras algo, búscalo en <b>“Ir a...”</b> o con <b>Ctrl + K</b>):</p>
     <table>
-      <tr><th>Grupo</th><th>Pantallas</th></tr>
-      <tr><td><b>Operatividad</b></td><td>Venta, Caja, Reseñas</td></tr>
-      <tr><td><b>Catálogos</b></td><td>Productos, Clientes</td></tr>
-      <tr><td><b>Historial</b></td><td>Ventas, Devoluciones, Facturas, Reportes</td></tr>
-      <tr><td><b>Administración</b></td><td>Config (Configuración)</td></tr>
+      <tr><th>Opción</th><th>Pestañas</th></tr>
+      <tr><td><b>Vender</b></td><td>Venta, Caja</td></tr>
+      <tr><td><b>Clientes</b></td><td>Clientes, Opiniones</td></tr>
+      <tr><td><b>Inventario</b></td><td>Productos</td></tr>
+      <tr><td><b>Dinero</b></td><td>Ventas, Devoluciones, Facturas, Reportes</td></tr>
+      <tr><td><b>Ajustes</b></td><td>Configuración del negocio</td></tr>
     </table>
     <p>Cada persona entra con su rol y solo ve lo que le corresponde:</p>
     <table>
       <tr><th>Rol</th><th>Qué puede hacer</th></tr>
       <tr><td><b>Dueño</b></td><td>Todo: vender, catálogo, precios, costos, inventario, caja, reportes, finanzas, configuración y facturación. Es el único que abre y asigna cajas, ajusta el monedero y da de alta empleados y sucursales.</td></tr>
       <tr><td><b>Encargado</b></td><td>Casi todo, excepto Finanzas, Nómina, Config y Equipo. Ve todas las ventas y puede usar cualquier caja abierta (no abrir una nueva). Autoriza cancelaciones.</td></tr>
-      <tr><td><b>Cajero / Empleado</b></td><td>Vender en su caja asignada, asignar o registrar clientes al cobrar (monedero) y facturar desde el ticket recién hecho. No entra a Productos ni a Clientes, no ve costos ni reportes, y en Historial → Ventas solo ve sus ventas.</td></tr>
+      <tr><td><b>Cajero / Empleado</b></td><td>Vender en su caja asignada, asignar o registrar clientes al cobrar (monedero) y facturar desde el ticket recién hecho. No entra a Productos ni a Clientes, no ve costos ni reportes, y en Dinero → Ventas solo ve sus ventas.</td></tr>
     </table>
     <p><b>Cómo entra cada quien:</b> el dueño con correo y contraseña (o huella de Windows si la activó); el empleado en <b>“Acceso Empleado”</b> con el <b>código del negocio + PIN de 4 dígitos</b>, <b>“Entrar con huella”</b> (lector USB) o <b>“Entrar con huella (Windows Hello)”</b>.</p>
     <div class="box tip">
       <div class="t">Autorización requerida</div>
-      <p><b>Cancelar una venta</b> y <b>facturar desde Historial → Ventas</b> piden autorización a los empleados. El dueño y el administrador pasan directo; el encargado confirma con el lector de huella USB, la biometría del equipo o su PIN, y toca <b>“Autorizar”</b>.</p>
+      <p><b>Cancelar una venta</b> y <b>facturar desde Dinero → Ventas</b> piden autorización a los empleados. El dueño y el administrador pasan directo; el encargado confirma con el lector de huella USB, la biometría del equipo o su PIN, y toca <b>“Autorizar”</b>.</p>
     </div>
 
-    <figure class="shot"><img loading="lazy" src="/capturas/pos-inicio.webp" alt="Pantalla de inicio de ALGORA POS"><figcaption><b>Inicio.</b> Al entrar ves el resumen del negocio: ventas del día, pedidos y estado de la caja.</figcaption></figure>
+    <figure class="shot"><img loading="lazy" src="/capturas/pos-inicio.webp" alt="Pantalla de inicio de ALGORA POS"><figcaption><b>Hoy.</b> Al entrar ves el resumen del negocio: ventas del día, pedidos y estado de la caja.</figcaption></figure>
 
     <h2 id="s2"><span class="num">2.</span>Hacer una venta y cobrar</h2>
     <div class="steps">
-      <div class="s"><h4>Agrega productos al carrito</h4><p>En <span class="path">Operatividad → Venta</span> toca los productos, escanéalos con lector USB o con el botón de cámara (“Escanear con cámara”). Búscalos en <b>“Buscar producto, SKU o código de barras...”</b>.</p></div>
+      <div class="s"><h4>Agrega productos al carrito</h4><p>En <span class="path">Vender → Venta</span> toca los productos, escanéalos con lector USB o con el botón de cámara (“Escanear con cámara”). Búscalos en <b>“Buscar producto, SKU o código de barras...”</b>.</p></div>
       <div class="s"><h4>Productos con opciones o a granel</h4><p>Si el producto tiene <b>opciones</b> (aderezos, extras), se abre una ventana para elegirlas (“Elige N”, “Hasta N”, “obligatorio”) y se agrega con <b>“Agregar · $X”</b>. Si es <b>a granel</b>, escribe la cantidad (por ejemplo kg) y ves el total al momento.</p></div>
       <div class="s"><h4>Revisa el carrito</h4><p>Ajusta cantidades con <b>+ / −</b> o usa <b>“Vaciar”</b>. Verás Subtotal, Descuento y Total.</p></div>
       <div class="s"><h4>Pulsa “Cobrar $…”</h4><p>Si la caja está cerrada, toca <b>“Abrir caja para cobrar”</b>: escribes el cambio inicial y la caja se abre ahí mismo, sin salir de la venta.</p></div>
@@ -106,7 +107,7 @@
     <p>En el cobro, <b>“Vender a crédito”</b>: elige un cliente con crédito disponible (“Disp: $X”) y toca <b>“Confirmar venta a crédito”</b>. Vence en los “Días de crédito” del cliente (30 si no tiene). Los clientes sin crédito aparecen como “Sin crédito — Asigna límite en Clientes”.</p>
 
     <h2 id="s4"><span class="num">4.</span>Catálogo de productos</h2>
-    <p>En <span class="path">Catálogos → Productos</span> tienes <b>“Importar”</b> (Excel o CSV), <b>“Etiquetas”</b> (imprimir códigos), <b>“Escanear”</b> y <b>“+ Nuevo producto”</b>.</p>
+    <p>En <span class="path">Inventario → Productos</span> tienes <b>“Importar”</b> (Excel o CSV), <b>“Etiquetas”</b> (imprimir códigos), <b>“Escanear”</b> y <b>“+ Nuevo producto”</b>.</p>
     <div class="steps">
       <div class="s"><h4>Nuevo producto</h4><p><b>“+ Nuevo producto”</b> (o <b>“Escanear”</b> un código para prellenar nombre y foto).</p></div>
       <div class="s"><h4>Llena lo básico</h4><p>Arriba están <b>foto</b> (Galería o cámara; casilla <b>“Quitar fondo y dejarlo blanco”</b>), <b>Nombre</b> y <b>Precio</b>, que son lo único obligatorio, y luego Costo, Categoría y existencias. Con eso ya puedes guardar.</p></div>
@@ -121,7 +122,7 @@
     <figure class="shot"><img loading="lazy" src="/capturas/pos-catalogo.webp" alt="Catálogo de productos"><figcaption><b>Catálogo.</b> Tus productos con precio, foto y existencias. Desde aquí creas, editas e importas.</figcaption></figure>
 
     <h2 id="s5"><span class="num">5.</span>Inventario / existencias</h2>
-    <p>En <span class="path">Catálogos → Productos</span>, toca un producto que controle inventario para abrir <b>Existencias</b>. Elige el modo:</p>
+    <p>En <span class="path">Inventario → Productos</span>, toca un producto que controle inventario para abrir <b>Existencias</b>. Elige el modo:</p>
     <ul>
       <li><b>Entrada</b>: recarga de mercancía, con <b>“Costo unitario de esta entrada (opcional)”</b> (recalcula el costo promedio). Botón <b>“Registrar entrada”</b>.</li>
       <li><b>Salida</b>: merma o consumo. Botón <b>“Registrar salida”</b>.</li>
@@ -131,7 +132,7 @@
 
     <h2 id="s6"><span class="num">6.</span>Caja: abrir, gastos y corte</h2>
     <div class="steps">
-      <div class="s"><h4>Abrir caja</h4><p>En <span class="path">Operatividad → Caja</span> → <b>“Abrir caja”</b>: <b>“Nombre de la caja”</b>, <b>“Encargado de la caja (opcional)”</b> (o “Sin asignar”) y <b>“Fondo de caja inicial”</b> (ya viene con el fondo de la última apertura; cámbialo si hoy es otro). Solo el dueño o el administrador abren cajas.</p></div>
+      <div class="s"><h4>Abrir caja</h4><p>En <span class="path">Vender → Caja</span> → <b>“Abrir caja”</b>: <b>“Nombre de la caja”</b>, <b>“Encargado de la caja (opcional)”</b> (o “Sin asignar”) y <b>“Fondo de caja inicial”</b> (ya viene con el fondo de la última apertura; cámbialo si hoy es otro). Solo el dueño o el administrador abren cajas.</p></div>
       <div class="s"><h4>Varias cajas</h4><p>El dueño puede abrir <b>“+ Otra caja”</b> (libre para otro equipo o para usarla aquí), <b>“Cambiar de caja”</b> y reasignar el encargado. Las etiquetas <b>ESTE EQUIPO</b> y <b>ASIGNADA A TI</b> indican cuál usas.</p></div>
       <div class="s"><h4>Registrar un gasto</h4><p>En <b>“Gastos del negocio” → “Agregar gasto”</b>: Descripción y Monto. Se resta del efectivo esperado. Las devoluciones en efectivo se registran solas como gasto.</p></div>
       <div class="s"><h4>Cerrar caja (corte)</h4><p><b>“Cerrar caja (corte)”</b>: fondo + ventas en efectivo − gastos = <b>“Efectivo esperado”</b>. Escribe el <b>“Conteo real en caja (efectivo)”</b>, revisa la <b>Diferencia</b> y <b>“Confirmar cierre”</b>. Los cortes pasados están en <b>“Historial de cortes”</b> con su detalle.</p></div>
@@ -141,7 +142,7 @@
     <figure class="shot"><img loading="lazy" src="/capturas/pos-caja.webp" alt="Caja y corte"><figcaption><b>Caja.</b> Fondo, ventas y gastos con el efectivo esperado; abajo, el historial de cortes.</figcaption></figure>
 
     <h2 id="s7"><span class="num">7.</span>Clientes, crédito y abonos</h2>
-    <p>En <span class="path">Catálogos → Clientes</span> → <b>“+ Nuevo”</b> basta con el <b>nombre</b> y el <b>teléfono</b>. Lo demás está plegado y lo abres solo si lo necesitas: <b>“Datos para factura”</b> (RFC, razón social, régimen fiscal, uso CFDI, C.P. fiscal) y <b>“Crédito”</b> (<b>Límite de crédito</b> y <b>Días de crédito</b>).</p>
+    <p>En <span class="path">Clientes → Clientes</span> → <b>“+ Nuevo”</b> basta con el <b>nombre</b> y el <b>teléfono</b>. Lo demás está plegado y lo abres solo si lo necesitas: <b>“Datos para factura”</b> (RFC, razón social, régimen fiscal, uso CFDI, C.P. fiscal) y <b>“Crédito”</b> (<b>Límite de crédito</b> y <b>Días de crédito</b>).</p>
     <ul>
       <li>Cada cliente muestra sus <b>visitas</b>, <b>gasto</b>, <b>última visita</b> y su <b>calificación</b> en las encuestas, con la etiqueta <b>Frecuente</b> o <b>Por recuperar</b>.</li>
       <li>Filtros <b>Frecuentes</b> (3 o más visitas en los últimos 45 días) y <b>Por recuperar</b> (2 o más visitas y más de 45 días sin volver: mándales una promoción desde Marketing). Ordena por nombre, mayor gasto, más visitas o visita reciente.</li>
@@ -156,11 +157,11 @@
       <li><b>“Imprimir”</b>: ticket de 58 u 80 mm con tu logo (el <b>Logo del negocio</b>, salvo que pongas uno distinto solo para el ticket) y pie de ticket (por defecto “¡Gracias por su compra!”).</li>
       <li><b>“WhatsApp”</b>: genera el PDF del ticket y lo comparte; el texto incluye el enlace a su <b>ticket digital</b>.</li>
       <li>Con las reseñas activas, el ticket impreso trae el QR <b>“Califícanos en 10 segundos”</b>: el cliente ve su ticket en el celular, lo descarga en PDF y califica su compra. Si le fue bien lo invitamos a tu ficha de Google Maps. Ver el <a href="resenas.html">manual de Reseñas</a>.</li>
-      <li>Para reimprimir, toca la venta en <span class="path">Historial → Ventas</span>.</li>
+      <li>Para reimprimir, toca la venta en <span class="path">Dinero → Ventas</span>.</li>
     </ul>
 
     <h3 id="impresora">Impresora térmica: tickets nítidos</h3>
-    <p>ALGORA imprime todo en negro puro, con letra de 10 px como mínimo, y pasa tu logo a blanco y negro para que la térmica no lo emborrone. En <span class="path">Administración → Config → Ticket impreso</span> elige el <b>Ancho de papel</b> de ese equipo (<b>58 mm</b> u <b>80 mm</b>; cada caja puede tener una impresora distinta) y usa <b>“Imprimir ticket de prueba”</b> para revisar el resultado.</p>
+    <p>ALGORA imprime todo en negro puro, con letra de 10 px como mínimo, y pasa tu logo a blanco y negro para que la térmica no lo emborrone. En <span class="path">Ajustes → Ticket impreso</span> elige el <b>Ancho de papel</b> de ese equipo (<b>58 mm</b> u <b>80 mm</b>; cada caja puede tener una impresora distinta) y usa <b>“Imprimir ticket de prueba”</b> para revisar el resultado.</p>
     <p>Configuración recomendada:</p>
     <ol>
       <li><b>Ventana de impresión de Chrome</b> (Más opciones): Tamaño de papel igual a tu rollo (58 o 80 mm, a veces “Roll Paper 58 x 297 mm”), Márgenes en <b>Ninguno</b>, Escala en <b>Predeterminada</b> (no “Ajustar”), sin Encabezados y pies de página, y con <b>Gráficos de fondo</b> marcado.</li>
@@ -171,7 +172,7 @@
 
     <h2 id="s13"><span class="num">9.</span>Cancelar una venta</h2>
     <div class="steps">
-      <div class="s"><h4>Busca la venta</h4><p>En <span class="path">Historial → Ventas</span> (filtra por fechas, sucursal u origen: POS, Online, Citas).</p></div>
+      <div class="s"><h4>Busca la venta</h4><p>En <span class="path">Dinero → Ventas</span> (filtra por fechas, sucursal u origen: POS, Online, Citas).</p></div>
       <div class="s"><h4>Cancélala</h4><p>Toca el ícono <b>“Cancelar venta”</b>. Los empleados necesitan autorización. Escribe el <b>“Motivo (opcional)”</b> y confirma <b>“Cancelar venta”</b>.</p></div>
     </div>
     <p>La venta deja de contar en caja, reportes y finanzas; el stock regresa; en ventas a crédito se revierte el adeudo; y el <b>monedero</b> se corrige solo (se quita lo que ganó y se le regresa lo que usó), incluida su tarjeta digital. Con <b>“Reactivar venta”</b> la recuperas. El dueño puede <b>“Eliminar definitivamente”</b> ventas canceladas. Filtros: Activas / Canceladas / Todas.</p>
@@ -179,7 +180,7 @@
     <h2 id="s14"><span class="num">10.</span>Devoluciones y notas de crédito</h2>
     <p>Para devolver <b>parte o toda</b> una venta (en plan completo):</p>
     <div class="steps">
-      <div class="s"><h4>Abre la devolución</h4><p>En <span class="path">Historial → Ventas</span>, ícono <b>“Devolver / Nota de crédito”</b> de la venta.</p></div>
+      <div class="s"><h4>Abre la devolución</h4><p>En <span class="path">Dinero → Ventas</span>, ícono <b>“Devolver / Nota de crédito”</b> de la venta.</p></div>
       <div class="s"><h4>Elige qué devolver</h4><p>En <b>“Selecciona qué devolver”</b> usa − / + o <b>“Todo”</b> en cada producto. Marca <b>“Marcar como merma (no regresa al inventario)”</b> si el producto no se puede revender, y escribe el <b>“Motivo (opcional)”</b>.</p></div>
       <div class="s"><h4>Confirma</h4><p>Revisa el <b>“Total a devolver”</b> y el método de <b>Reembolso</b> (se elige solo según cómo pagó: efectivo como gasto de caja, tarjeta en tu terminal, QR o transferencia, o saldo del cliente si fue a crédito) y toca <b>“Confirmar devolución”</b>.</p></div>
     </div>
@@ -187,19 +188,19 @@
       <li>Puedes hacer varias devoluciones de la misma venta hasta completar lo vendido. El folio es NC-venta-número.</li>
       <li>Si hubo descuento en la venta, se devuelve lo que el cliente realmente pagó.</li>
       <li><b>Monedero:</b> se le quita lo que ganó por esos productos y se le regresa lo que pagó con monedero, en proporción a lo devuelto. Su tarjeta digital se actualiza sola.</li>
-      <li>En <span class="path">Historial → Devoluciones</span> ves las <b>“Notas de crédito”</b> (con el total devuelto) y las <b>“Solicitudes”</b> de devolución o cancelación de la tienda en línea (“Rechazar”, “Revisar y aprobar”, “Aprobar cancelación”).</li>
+      <li>En <span class="path">Dinero → Devoluciones</span> ves las <b>“Notas de crédito”</b> (con el total devuelto) y las <b>“Solicitudes”</b> de devolución o cancelación de la tienda en línea (“Rechazar”, “Revisar y aprobar”, “Aprobar cancelación”).</li>
       <li>El dueño puede abrir una nota y <b>“Eliminar nota”</b>: deshace el stock, el reembolso en caja, el saldo del cliente y el ajuste del monedero.</li>
     </ul>
 
     <h2 id="s8"><span class="num">11.</span>Facturación CFDI 4.0</h2>
     <div class="steps">
-      <div class="s"><h4>Abre “Facturar venta”</h4><p>Desde el botón <b>“Facturar”</b> del ticket, o en <span class="path">Historial → Ventas</span> con el ícono <b>“Facturar (CFDI)”</b> (los empleados necesitan autorización).</p></div>
+      <div class="s"><h4>Abre “Facturar venta”</h4><p>Desde el botón <b>“Facturar”</b> del ticket, o en <span class="path">Dinero → Ventas</span> con el ícono <b>“Facturar (CFDI)”</b> (los empleados necesitan autorización).</p></div>
       <div class="s"><h4>Captura los datos fiscales</h4><p>Si la venta ya tenía cliente, aparece seleccionado. Si no, <b>“Buscar cliente por RFC o nombre...”</b> o <b>“Nuevo cliente”</b>: <b>RFC</b>, <b>Razón social</b>, <b>Régimen fiscal</b>, <b>Uso CFDI</b>, <b>Email</b> y <b>C.P. fiscal</b> (5 dígitos; obligatorio para timbrar). Revisa el <b>“Resumen de factura”</b>.</p></div>
       <div class="s"><h4>Timbra</h4><p><b>“Timbrar factura CFDI”</b> (o <b>“Timbrar factura PPD”</b> en ventas a crédito). Luego <b>Descargar PDF</b>, <b>Descargar XML</b> o <b>“Enviar por correo a …”</b>. Arriba ves los timbres que te quedan.</p></div>
     </div>
     <div class="box warn">
       <div class="t">Requisitos para timbrar</div>
-      <p>Necesitas la <b>Facturación CFDI 4.0</b> configurada en <span class="path">Config</span> y timbres disponibles. Sin eso, ALGORA genera un <b>comprobante interno</b> (“Generar comprobante”, sin validez fiscal). En pruebas aparece “MODO PRUEBA - SIN VALIDEZ FISCAL”. Si el timbrado falla, puedes <b>“Generar solo comprobante interno (sin timbrar)”</b>.</p>
+      <p>Necesitas la <b>Facturación CFDI 4.0</b> configurada en <span class="path">Ajustes</span> y timbres disponibles. Sin eso, ALGORA genera un <b>comprobante interno</b> (“Generar comprobante”, sin validez fiscal). En pruebas aparece “MODO PRUEBA - SIN VALIDEZ FISCAL”. Si el timbrado falla, puedes <b>“Generar solo comprobante interno (sin timbrar)”</b>.</p>
     </div>
 
     <h2 id="s9"><span class="num">12.</span>Con y sin internet</h2>
@@ -207,7 +208,7 @@
     <p>Sí necesitan internet: enviar cobro a la terminal, timbrar CFDI, el monedero (saldo, tarjetas y registro de clientes por teléfono), registrar gastos y abonos, devoluciones, cancelar ventas, autorizar con PIN y buscar la clave SAT.</p>
 
     <h2 id="s10"><span class="num">13.</span>Configuración clave</h2>
-    <p>En <span class="path">Administración → Config</span>:</p>
+    <p>En <span class="path">Ajustes</span>:</p>
     <ul>
       <li><b>Datos del negocio:</b> nombre, RFC, dirección, teléfono, <b>Código de negocio</b> (el que usan tus empleados para entrar; botón “Copiar”) y <b>“Bloqueo de caja por inactividad (minutos)”</b> (0 = nunca; aplica por equipo).</li>
       <li><b>Logo del negocio</b> (en Datos del negocio): es uno solo para el ticket, la tienda en línea, la tarjeta del monedero y la factura. Si quieres otro solo en el ticket, en Ticket impreso usa <b>“Usar otro solo en el ticket”</b>, y <b>“Usar el del negocio”</b> para regresar.</li>
@@ -237,7 +238,7 @@
       <tr><td>“Sin stock disponible” o “Solo hay N …”.</td><td>El producto controla inventario y no hay suficiente. Registra una entrada.</td></tr>
       <tr><td>“Producto no encontrado: …” al escanear.</td><td>El código no está dado de alta. Créalo en Productos o revisa el código de barras.</td></tr>
       <tr><td>“Elige las opciones obligatorias”.</td><td>El producto tiene un grupo de opciones obligatorio: elige una antes de agregarlo.</td></tr>
-      <tr><td>La caja parece cerrarse sola.</td><td>Es el bloqueo por inactividad: el empleado reingresa su PIN. Se ajusta en Config → Datos del negocio.</td></tr>
+      <tr><td>La caja parece cerrarse sola.</td><td>Es el bloqueo por inactividad: el empleado reingresa su PIN. Se ajusta en Ajustes → Datos del negocio.</td></tr>
       <tr><td>No timbra la factura.</td><td>Falta el C.P. fiscal (5 dígitos) o no hay timbres. Revisa la configuración de CFDI.</td></tr>
       <tr><td>El ticket sale borroso o la letra chica no se lee.</td><td>Revisa que el Ancho de papel sea el de tu rollo y sigue la <a href="#impresora">configuración recomendada</a>: márgenes en Ninguno, escala Predeterminada y densidad alta en el driver.</td></tr>
       <tr><td>El cajón no abre.</td><td>Suele ser impresora con driver de Windows: instala el Agente de cajón y, en Chrome, da permiso de “red local” al pulsar “Buscar agente”.</td></tr>
