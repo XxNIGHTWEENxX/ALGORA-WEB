@@ -104,7 +104,7 @@
     </div>
     <p>Todo sobre el monedero (configuración, tarjeta física y tarjeta digital) está en el <a href="monedero.html">manual de Monedero y tarjetas digitales</a>.</p>
     <h3>Venta a crédito</h3>
-    <p>En el cobro, <b>“Vender a crédito”</b>: elige un cliente con crédito disponible (“Disp: $X”) y toca <b>“Confirmar venta a crédito”</b>. Vence en los “Días de crédito” del cliente (30 si no tiene). Los clientes sin crédito aparecen como “Sin crédito — Asigna límite en Clientes”.</p>
+    <p>En el cobro, <b>“Vender a crédito”</b>: busca al cliente, revisa cuánto debe y cuánto tiene <b>disponible</b>, y confirma. Vence en sus “Días de crédito” (30 si no tiene). Si no tiene crédito o no le alcanza, ahí mismo se lo abres o amplías con el <b>PIN o huella</b> del encargado o del dueño. Para un cliente nuevo <b>solo el nombre es obligatorio</b>. Paso a paso en el <a href="ventas-a-credito.html">manual de Ventas a crédito</a>.</p>
 
     <h2 id="s4"><span class="num">4.</span>Catálogo de productos</h2>
     <p>En <span class="path">Inventario → Productos</span> tienes <b>“Importar”</b> (Excel o CSV), <b>“Etiquetas”</b> (imprimir códigos), <b>“Escanear”</b> y <b>“+ Nuevo producto”</b>.</p>
@@ -142,12 +142,13 @@
     <figure class="shot"><img loading="lazy" src="/capturas/pos-caja.webp" alt="Caja y corte"><figcaption><b>Caja.</b> Fondo, ventas y gastos con el efectivo esperado; abajo, el historial de cortes.</figcaption></figure>
 
     <h2 id="s7"><span class="num">7.</span>Clientes, crédito y abonos</h2>
-    <p>En <span class="path">Clientes → Clientes</span> → <b>“+ Nuevo”</b> basta con el <b>nombre</b> y el <b>teléfono</b>. Lo demás está plegado y lo abres solo si lo necesitas: <b>“Datos para factura”</b> (RFC, razón social, régimen fiscal, uso CFDI, C.P. fiscal) y <b>“Crédito”</b> (<b>Límite de crédito</b> y <b>Días de crédito</b>).</p>
+    <p>En <span class="path">Clientes → Clientes</span> → <b>“+ Nuevo”</b> <b>solo el nombre es obligatorio</b>; el teléfono sirve para mandarle avisos y su monedero. No se permiten dos clientes con el mismo nombre: agrega algo que los distinga, como <b>“Juan (taller)”</b>. Lo demás está plegado y lo abres solo si lo necesitas: <b>“Datos para factura”</b> (RFC, razón social, régimen fiscal, uso CFDI, C.P. fiscal) y <b>“Crédito”</b> (<b>Límite de crédito</b> y <b>Días de crédito</b>).</p>
     <ul>
       <li>Cada cliente muestra sus <b>visitas</b>, <b>gasto</b>, <b>última visita</b> y su <b>calificación</b> en las encuestas, con la etiqueta <b>Frecuente</b> o <b>Por recuperar</b>.</li>
       <li>Filtros <b>Frecuentes</b> (3 o más visitas en los últimos 45 días) y <b>Por recuperar</b> (2 o más visitas y más de 45 días sin volver: mándales una promoción desde Marketing). Ordena por nombre, mayor gasto, más visitas o visita reciente.</li>
-      <li>La ficha muestra <b>Límite / Adeudo / Disponible</b>, el <b>Monedero</b> y su tarjeta.</li>
-      <li><b>Abonos:</b> si el cliente debe, en <b>“Registrar abono”</b> escribe el <b>Monto</b>, elige Efectivo, Tarjeta o Transferencia y toca <b>“Abonar”</b>. Si la venta se facturó como PPD, el complemento de pago se emite solo.</li>
+      <li>El filtro <b>“Con adeudo”</b> muestra a quienes te deben y el adeudo total.</li>
+      <li>La ficha muestra <b>Límite / Adeudo / Disponible</b>, sus <b>“Cuentas por pagar”</b> producto por producto, el <b>Monedero</b> y su tarjeta.</li>
+      <li><b>Abonos:</b> si el cliente debe, en <b>“Registrar abono”</b> escribe el <b>Monto</b>, elige Efectivo, Tarjeta o Transferencia y toca <b>“Abonar”</b>. Se paga primero la venta más antigua. Si la venta se facturó como PPD, el complemento de pago se emite solo.</li>
     </ul>
 
     <figure class="shot"><img loading="lazy" src="/capturas/pos-clientes.webp" alt="Directorio de clientes"><figcaption><b>Clientes.</b> Directorio con datos fiscales, crédito y monedero de lealtad.</figcaption></figure>

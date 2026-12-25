@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALGORA · Manual — Ventas a crédito</title>
+<meta name="description" content="Manual de ALGORA POS: Ventas a crédito. Guía paso a paso para usarlo en tu negocio.">
+<link rel="stylesheet" href="manual.css">
+</head>
+<body>
+<div class="doc">
+  <div class="cover">
+    <img class="brand-logo" src="/ALGORA_Logo_blanco.png" alt="ALGORA">
+    <div class="k">Manual de usuario</div>
+    <h1>Ventas <span class="gold">a crédito</span></h1>
+    <p>Cobra a la cuenta del cliente, abre o amplía su crédito, mira quién te debe y registra sus abonos.</p>
+    <div class="meta">Serie de manuales ALGORA · Ventas a crédito · Para dueño, encargado y quien cobra</div>
+    <a class="back" href="index.html">← Ver todos los manuales</a>
+  </div>
+  <main>
+    <div class="toc">
+      <h4>Contenido</h4>
+      <ol>
+        <li><a href="#s1">Qué es y dónde está</a></li>
+        <li><a href="#s2">Cobrar a crédito</a></li>
+        <li><a href="#s3">Cliente nuevo: solo el nombre</a></li>
+        <li><a href="#s4">Dos clientes con el mismo nombre</a></li>
+        <li><a href="#s5">Quién puede hacer qué</a></li>
+        <li><a href="#s6">Ver quién te debe</a></li>
+        <li><a href="#s7">Registrar un abono</a></li>
+        <li><a href="#s8">Cancelar o devolver</a></li>
+        <li><a href="#s9">Solución de problemas</a></li>
+      </ol>
+    </div>
+
+    <h2 id="s1"><span class="num">1.</span>Qué es y dónde está</h2>
+<p>El cliente se lleva lo que compró y lo paga después. El total se suma a su <b>adeudo</b> y no entra dinero a la caja en ese momento. Está en todos los cobros:</p>
+    <table>
+      <tr><th>Dónde cobras</th><th>Botón</th></tr>
+      <tr><td>Vender (mostrador)</td><td>“Vender a crédito”</td></tr>
+      <tr><td>Mesas y para llevar (toda la cuenta o solo una parte)</td><td>“A crédito”</td></tr>
+      <tr><td>Citas, paquetes, membresías, habitaciones y taquilla de eventos</td><td>“A crédito (el cliente paga después)”</td></tr>
+      <tr><td>Con Aura</td><td>“Cobra la mesa 4 a crédito de Daniel”</td></tr>
+    </table>
+    <div class="box warn"><div class="t">Necesitas una caja abierta</div><p>La venta queda registrada en la caja del equipo, aunque no sume efectivo.</p></div>
+
+    <h2 id="s2"><span class="num">2.</span>Cobrar a crédito</h2>
+<div class="steps">
+      <div class="s"><h4>Elige “A crédito”</h4><p>En la pantalla de cobro. Se abre la ventana <b>“A crédito · $…”</b>.</p></div>
+      <div class="s"><h4>Busca al cliente</h4><p>Por nombre o teléfono. En la lista ves cuánto debe y cuánto le queda: <b>“Disponible $…”</b> o <b>“Sin crédito”</b>.</p></div>
+      <div class="s"><h4>Revisa</h4><p>Ves lo que <b>debe hoy</b>, su <b>límite</b>, cuánto <b>deberá con este cobro</b> y la fecha en que vence.</p></div>
+      <div class="s"><h4>Confirma</h4><p>Si le alcanza el crédito, se cobra sin pedir autorización. El ticket desglosa cada producto y dice <b>Crédito</b> y <b>Pendiente</b>.</p></div>
+    </div>
+    <ul>
+      <li>La <b>propina</b> no se carga a crédito: se paga en el momento.</li>
+      <li>En una mesa puedes pasar a crédito solo la parte de una persona o de unos productos, y cobrar lo demás como siempre.</li>
+      <li>Las ventas a crédito no acumulan saldo en el monedero.</li>
+      <li>Vence según los <b>días de crédito</b> del cliente (30 si no se indicaron).</li>
+    </ul>
+
+    <h2 id="s3"><span class="num">3.</span>Cliente nuevo: solo el nombre</h2>
+<div class="steps">
+      <div class="s"><h4>Registra al cliente</h4><p>En la misma ventana, elige cliente nuevo y escribe su <b>nombre</b>. El <b>teléfono es opcional</b>; sin él no se le pueden mandar recordatorios.</p></div>
+      <div class="s"><h4>Pon el límite y los días</h4><p><b>Límite de crédito</b>: lo más que puede deber. <b>Días para pagar</b>: 30 si no cambias nada.</p></div>
+      <div class="s"><h4>Pide la autorización</h4><p>Toca <b>“Pedir autorización”</b>. El encargado o el dueño pone su <b>PIN o huella</b>. Si tú eres el dueño, el botón dice <b>“Abrir crédito”</b> y no pide PIN.</p></div>
+    </div>
+    <p>Si el cliente ya existe pero no tiene crédito o no le alcanza, aparece <b>“Abrirle crédito”</b> o <b>“Ampliar su límite”</b> con la misma autorización.</p>
+
+    <h2 id="s4"><span class="num">4.</span>Dos clientes con el mismo nombre</h2>
+<p>Para no cobrarle a la persona equivocada, ALGORA no deja registrar dos clientes con el mismo nombre. Agrega algo que los distinga: <b>“Juan (taller)”</b>, <b>“Juan (vecino)”</b>.</p>
+    <ul>
+      <li>Si hay nombres parecidos, antes de cobrar te pide confirmar quién es y te muestra cuánto debe cada uno.</li>
+      <li>Si el teléfono ya es de otro cliente, te dice de quién. Si es otra persona, pon su propio teléfono o déjalo vacío.</li>
+    </ul>
+
+    <h2 id="s5"><span class="num">5.</span>Quién puede hacer qué</h2>
+<table>
+      <tr><th>Acción</th><th>Empleado</th><th>Encargado</th><th>Dueño</th></tr>
+      <tr><td>Cobrar a crédito a quien ya tiene límite disponible</td><td>Sí</td><td>Sí</td><td>Sí</td></tr>
+      <tr><td>Abrir o ampliar un crédito</td><td>Con PIN o huella del encargado o dueño</td><td>Con su PIN o huella</td><td>Sí</td></tr>
+      <tr><td>Ver clientes, adeudos y registrar abonos</td><td>Con el permiso “Productos, clientes y proveedores”</td><td>Sí</td><td>Sí</td></tr>
+    </table>
+    <p>Los permisos se cambian en <span class="path">Equipo → Editar empleado → Permisos</span>. Cuando se abre o cambia un crédito, al dueño y al encargado les llega un aviso con quién lo pidió y quién lo autorizó.</p>
+
+    <h2 id="s6"><span class="num">6.</span>Ver quién te debe</h2>
+<p>En <span class="path">Clientes → Clientes</span> toca el filtro <b>“Con adeudo”</b>: verás a quienes deben y el <b>adeudo total</b>. Al abrir a un cliente ves <b>Límite / Adeudo / Disponible</b> y sus <b>“Cuentas por pagar”</b>, venta por venta y producto por producto.</p>
+    <p>Para recordarles, en Marketing existe el segmento <b>“Con adeudo”</b>. Los avisos de créditos por vencer se activan en <span class="path">Ajustes → Notificaciones</span>.</p>
+
+    <h2 id="s7"><span class="num">7.</span>Registrar un abono</h2>
+<div class="steps">
+      <div class="s"><h4>Abre al cliente</h4><p>En <span class="path">Clientes → Clientes</span>, busca su nombre.</p></div>
+      <div class="s"><h4>Escribe el monto</h4><p>En <b>“Registrar abono”</b>, elige Efectivo, Tarjeta o Transferencia. Con terminal conectada, el monto se manda solo a la terminal.</p></div>
+      <div class="s"><h4>Toca “Abonar”</h4><p>El adeudo baja al instante. Los abonos pagan primero la venta más antigua.</p></div>
+    </div>
+    <div class="box tip"><div class="t">El efectivo entra solo a la caja</div><p>Un abono en efectivo se suma a la caja abierta de ese equipo como <b>entrada de efectivo</b>, con el nombre del cliente. Sube el efectivo esperado del corte y no cuenta como venta. No lo registres otra vez. Si no hay caja abierta, el abono se guarda y te avisa que ese dinero no entró a la caja.</p></div>
+    <p>Si la venta se facturó como PPD, el complemento de pago se emite solo.</p>
+
+    <h2 id="s8"><span class="num">8.</span>Cancelar o devolver</h2>
+<p>Al cancelar una venta a crédito o hacer una devolución, el adeudo del cliente baja solo. No hay que corregirlo a mano.</p>
+
+    <h2 id="s9"><span class="num">9.</span>Solución de problemas</h2>
+<ul>
+      <li><b>“No le alcanza”:</b> amplía su límite con autorización o cobra una parte con otro método.</li>
+      <li><b>“Sin conexión”:</b> puedes cobrar a quien ya tiene crédito con el último saldo guardado. Abrir o ampliar un crédito necesita internet.</li>
+      <li><b>No encuentro el adeudo:</b> revisa el nombre exacto en el ticket; quizá se cargó a otro cliente con nombre parecido.</li>
+      <li><b>“Ya hay un cliente…”:</b> búscalo por su nombre o agrega algo que distinga al nuevo.</li>
+    </ul>
+  </main>
+  <footer>
+    <div><b>ALGORA TECH S.A.S. de C.V.</b> · Manual — Ventas a crédito<br>Soporte técnico: WhatsApp 565 918 6986 · ventas.cliente@algora.com.mx · Ventas: WhatsApp 294 111 4401</div>
+    <div>algora.com.mx · Hecho en México</div>
+  <div style="margin-top:6px;font-size:12px"><a href="https://www.algorapos.com.mx/privacidad" target="_blank" rel="noopener">Aviso de privacidad</a> · <a href="https://www.algorapos.com.mx/terminos" target="_blank" rel="noopener">Términos</a> · <a href="https://www.algorapos.com.mx/cookies" target="_blank" rel="noopener">Cookies</a> · <a href="https://www.instagram.com/algor.atech/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/1181549718370950" target="_blank" rel="noopener">Facebook</a></div>
+</footer>
+</div>
+<script src="/consent.js" defer></script>
+</body>
+</html>
